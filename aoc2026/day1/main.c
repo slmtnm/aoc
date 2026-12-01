@@ -59,8 +59,7 @@ int main() {
 		continue;
 	}
 
-        pairs[size].number = number;
-	pairs[size].count = 1;
+        pairs[size] = (Pair) { .number = number, .count = 1 };
 	size++;
     }
 
