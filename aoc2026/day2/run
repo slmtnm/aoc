@@ -1,0 +1,9 @@
+#!/bin/bash
+
+gcc -o part1 part1.c
+./part1
+rm part1
+
+gcc -o part2 part2.c
+./part2
+rm part2
